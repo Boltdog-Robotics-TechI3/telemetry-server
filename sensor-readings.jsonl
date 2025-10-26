@@ -1,0 +1,11 @@
+{"type":"sensor","sensor":"left-tw-rot","value":23.42}
+{"type":"sensor", "sensor":"left-tw-head","value":359}
+{"type":"sensor","sensor":"right-tw-rot","value":45.7}
+{"type":"sensor","sensor":"back-tw-rot","value":101325}
+{"type":"sensor","sensor":"rotation","value":23.42}
+{"type":"sensor","sensor":"heading","value":45.7}
+{"type":"sensor","sensor":"back-tw-rot","value":101325}
+{"type":"stdout","msg":"Lorem Ipsum"}
+
+{"node":1,"sensor":"co2","value":500}
+{"node":2,"sensor":"geo","value":100}

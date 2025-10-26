@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <title>Logger</title>
+        <link rel="stylesheet" href="./logger.css">
+    </head>
+    <body>
+        <nav>
+            <a class="nav-btn" href="../dashboard/index.html">Dashboard</a>
+            <a class="nav-btn" href="./index.html" aria-current="page">Logger</a>
+        </nav>
+        <div id="serial-log" role="log">
+            <pre id="serial-log-content"></pre>
+        </div>
+        <script src="/socket.io/socket.io.js"></script>
+        <script src="./logger.js"></script>
+    </body>
+</html>
